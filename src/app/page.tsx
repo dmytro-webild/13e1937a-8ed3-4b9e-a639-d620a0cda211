@@ -91,7 +91,7 @@ export default function LandingPage() {
 
   <div id="rooms" data-section="rooms">
       <ProductCardOne
-      animationType="slide-up"
+      animationType="scale-rotate"
       textboxLayout="default"
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={false}
